@@ -102,6 +102,12 @@ describe( 'errors', function () {
 			} );
 	} );
 
+	it( 'should not find Parse.ly metadata, reject promise', () => {
+		const $ = cheerio.load( '<html><head><title>No metadata</title></head></html>' );
+		const prom = meta.parseParsely( $ );
+		return assert.fails( prom );
+	} );
+
 	it( 'should not find JSON-LD, reject promise', () => {
 		const url = 'http://example.com';
 		return fetchBody( url )

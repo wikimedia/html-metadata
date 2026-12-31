@@ -191,6 +191,16 @@ exports.parsePrism = function ( chtml ) {
 };
 
 /**
+ * Scrapes Parse.ly data given html object
+ *
+ * @param  {Object}   chtml      html Cheerio object
+ * @return {Object}              Promise for metadata
+ */
+exports.parseParsely = function ( chtml ) {
+	return index.parseParsely( chtml );
+};
+
+/**
  * Global exportable list of scraping promises with string keys
  *
  * @type {Object}
