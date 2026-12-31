@@ -157,6 +157,17 @@
 		"url": "https://www.turtles.com",
 		"doi": "10.1000/123"
 	},
+	"parsely": {
+		"title": "Turtles are AWESOME!!1",
+		"link": "http://example.com/turtles",
+		"type": "post",
+		"image-url": "http://example.com/turtle.jpg",
+		"pub-date": "2012-02-04T12:00:00+00:00",
+		"section": "Turtles",
+		"author": [ "Turtle Lvr", "Turtle H8r" ],
+		"tags": "turtles, awesome",
+		"post-id": "123"
+	},
 	"schemaOrg": {
 		"items": [
 			{
